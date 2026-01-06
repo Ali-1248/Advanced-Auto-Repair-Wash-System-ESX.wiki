@@ -6,8 +6,8 @@ Found an issue? Don't panic! Most problems are caused by small configuration mis
 
 ### ❓ Why can't I see the markers or blips?
 * **Draw Distance**: Ensure you are close enough. Check `Config.Visuals.drawDistance`.
-* **Script Naming**: Ensure the folder is named exactly `alibaba_autorepair`. Renaming the folder can break internal references.
-* **Console Check**: Look at your server console. If you see `[alibaba_autorepair] failed to load`, a dependency is missing.
+* **Script Naming**: Ensure the folder is named exactly `esx_auto_repair`. Renaming the folder can break internal references.
+* **Console Check**: Look at your server console. If you see `[esx_auto_repair] failed to load`, a dependency is missing.
 
 ---
 
@@ -48,4 +48,4 @@ If your problem persists, please follow these steps:
 
 ---
 > [!TIP]
-> **Pro Tip:** Using the `/refresh` and `/restart alibaba_autorepair` commands is the fastest way to test your new configuration changes without restarting the whole server.
+> **Pro Tip:** Using the `/refresh` and `/restart esx_auto_repair` commands is the fastest way to test your new configuration changes without restarting the whole server.
