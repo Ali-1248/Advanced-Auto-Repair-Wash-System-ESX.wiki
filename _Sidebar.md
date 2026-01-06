@@ -3,7 +3,11 @@
 * [[Installation Guide]]
 * [[Configuration]]
 * [[Developer API & Events]]
-* [[Troubleshooting & FAQ]]
 
-### 🆘 Support
+### 🆘 Help & Support
+* [[Troubleshooting]]
 * [Report a Bug](https://github.com/Ali-1248/Advanced-Auto-Repair-Wash-System-ESX/issues)
+
+---
+**Version:** `1.0.0`
+**Status:** `Stable`
