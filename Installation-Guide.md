@@ -4,7 +4,7 @@ Follow these steps carefully to ensure the script functions correctly on your se
 
 ### 1️⃣ Download & Placement
 * Download the latest release from this repository.
-* Extract the folder and rename it to `alibaba_autorepair`.
+* Extract the folder and rename it to `esx_auto_repair`.
 * Move the folder into your server's `resources` directory.
 
 ### 2️⃣ Prerequisites
@@ -15,10 +15,10 @@ This script is built for **ESX**. Ensure you have the following requirements:
 ### 3️⃣ Server Configuration
 Open your `server.cfg` and add the following line to your resource list:
 ```cfg
-ensure alibaba_autorepair
+ensure esx_auto_repair
 ```
 ### 4️⃣ Final Steps
-* Restart your server or use `refresh` and `start alibaba_autorepair` in the server console.
+* Restart your server or use `refresh` and `start esx_auto_repair` in the server console.
 * **Note**: No SQL file is required. The script automatically interacts with your existing `users` table for payments.
 
 > [!TIP]
