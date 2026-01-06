@@ -1,15 +1,15 @@
 # 💻 Developer API & Technical Documentation
 
-This page is designed for developers who want to integrate **Alibaba Auto-Repair** with other scripts, such as custom radial menus, VIP systems, or admin tools.
+This page is designed for developers who want to integrate **Advanced Auto Repair Wash System ESX** with other scripts, such as custom radial menus, VIP systems, or admin tools.
 
 ---
 
 ### 🔌 Server-Side Events
 You can trigger these events from other scripts to interact with the repair or wash logic.
 
-#### `alibaba_repair:server:syncVehicle`
+#### `esx_auto_repair:server:syncVehicle`
 This event synchronizes the repair or wash status across all players on the server.
-* **Usage**: `TriggerServerEvent('alibaba_repair:server:syncVehicle', vehicleNetId, type)`
+* **Usage**: `TriggerServerEvent('esx_auto_repair:server:syncVehicle', vehicleNetId, type)`
 * **Types**: Use `'repair'` for fixing the engine or `'wash'` for cleaning.
 
 ---
@@ -19,7 +19,7 @@ Use these exports to check the player's status or integrate with external UI/Men
 
 ```lua
 -- Returns true if the player is currently performing an action (Repairing/Washing)
-local isBusy = exports['alibaba_autorepair']:isBusy()
+local isBusy = exports['esx_auto_repair']:isBusy()
 
 if isBusy then
     print("Action in progress - Menu access blocked!")
@@ -57,4 +57,4 @@ This script is built for high-performance servers:
 > This script is highly optimized using state-aware loops. Do **NOT** add `Wait(0)` or unnecessary `Tick` handlers in the client-side code, as it will break the 0.00ms idle performance.
 
 > [!TIP]
-> **Integration Tip**: To integrate with a **Custom Radial Menu**, simply trigger the `alibaba_repair:client:startAction` event when the player's vehicle is inside a valid zone.
+> **Integration Tip**: To integrate with a **Custom Radial Menu**, simply trigger the `esx_auto_repair:client:startAction` event when the player's vehicle is inside a valid zone.
