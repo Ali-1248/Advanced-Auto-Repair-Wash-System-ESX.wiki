@@ -5,7 +5,7 @@
 * [[Developer API & Events]]
 
 ### 🆘 Help & Support
-* [[Troubleshooting]]
+* [[Troubleshooting & FAQ]]
 * [Report a Bug](https://github.com/Ali-1248/Advanced-Auto-Repair-Wash-System-ESX/issues)
 
 ---
