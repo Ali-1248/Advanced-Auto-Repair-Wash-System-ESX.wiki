@@ -26,7 +26,7 @@ Welcome to the **most optimized and feature-rich** vehicle maintenance system fo
 | [🚀 Installation Guide](Installation-Guide) | Get the script running in under 2 minutes. |
 | [⚙️ Configuration](Configuration) | Learn how to balance prices and customize locations. |
 | [💻 Developer API](Developer-API-&-Events) | Integration guide for custom menus and advanced triggers. |
-| [🆘 Troubleshooting & FAQ](Troubleshooting & FAQ) | Common fixes for the most frequent setup mistakes. |
+| [🆘 Troubleshooting & FAQ](Troubleshooting-&-FAQ) | Common fixes for the most frequent setup mistakes. |
 
 ---
 
